@@ -1,4 +1,3861 @@
 {
  "version": 1,
- "styles": []
+ "styles": [
+  {
+   "id": "snow-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-swetsy-gray.zip",
+   "hash": "d446f930e6689efc"
+  },
+  {
+   "id": "grass-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-swetsy-gray.zip",
+   "hash": "60be346d01141ef2"
+  },
+  {
+   "id": "fire-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-swetsy-gray.zip",
+   "hash": "5c36cb7202058639"
+  },
+  {
+   "id": "hud-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-swetsy-gray.zip",
+   "hash": "f11155d56d1f0b00"
+  },
+  {
+   "id": "inventory-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-swetsy-gray.zip",
+   "hash": "66bd93e71eb90695"
+  },
+  {
+   "id": "particles-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-swetsy-gray.zip",
+   "hash": "f856233024d40215"
+  },
+  {
+   "id": "axe-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-swetsy-gray.zip",
+   "hash": "0b5d46515b5e45a1"
+  },
+  {
+   "id": "armor-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-swetsy-gray.zip",
+   "hash": "6ba9136650b7cd3c"
+  },
+  {
+   "id": "crystal-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-swetsy-gray.zip",
+   "hash": "ea8b44f9a26653c4"
+  },
+  {
+   "id": "obsidian-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-swetsy-gray.zip",
+   "hash": "4e49dc9c531a0300"
+  },
+  {
+   "id": "anchor-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-swetsy-gray.zip",
+   "hash": "1d7f9ae566b74454"
+  },
+  {
+   "id": "glowstone-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-swetsy-gray.zip",
+   "hash": "14e87f083ca5130f"
+  },
+  {
+   "id": "pearl-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-swetsy-gray.zip",
+   "hash": "1ec1c347e773cc52"
+  },
+  {
+   "id": "potion-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "POTION",
+   "author": "tonqx",
+   "file": "styles/POTION/potion-swetsy-gray.zip",
+   "hash": "61510920dc992e4d"
+  },
+  {
+   "id": "bow-swetsy-gray",
+   "name": "Swetsy Gray",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-swetsy-gray.zip",
+   "hash": "6c4f01d6d7320e9d"
+  },
+  {
+   "id": "grass-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-bluxycrystal-v1-4.zip",
+   "hash": "f1e2ab607832fbce"
+  },
+  {
+   "id": "fire-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-bluxycrystal-v1-4.zip",
+   "hash": "ca338f6dff29dda8"
+  },
+  {
+   "id": "hud-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-bluxycrystal-v1-4.zip",
+   "hash": "bf12fea11a2edb3c"
+  },
+  {
+   "id": "inventory-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-bluxycrystal-v1-4.zip",
+   "hash": "c3e9eef79d983708"
+  },
+  {
+   "id": "particles-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-bluxycrystal-v1-4.zip",
+   "hash": "4bf38ca1d968efd9"
+  },
+  {
+   "id": "sword-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-bluxycrystal-v1-4.zip",
+   "hash": "e35caf189f19f8c6"
+  },
+  {
+   "id": "axe-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-bluxycrystal-v1-4.zip",
+   "hash": "f1a323416077c8aa"
+  },
+  {
+   "id": "pickaxe-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-bluxycrystal-v1-4.zip",
+   "hash": "a985cda7ac178a87"
+  },
+  {
+   "id": "armor-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-bluxycrystal-v1-4.zip",
+   "hash": "7d22e197a7932970"
+  },
+  {
+   "id": "diamond-sword-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-bluxycrystal-v1-4.zip",
+   "hash": "c9b502a1a776c192"
+  },
+  {
+   "id": "netherite-sword-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-bluxycrystal-v1-4.zip",
+   "hash": "f785e03b680647cf"
+  },
+  {
+   "id": "netherite-armor-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-bluxycrystal-v1-4.zip",
+   "hash": "4ec02742dbff7bc6"
+  },
+  {
+   "id": "shield-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-bluxycrystal-v1-4.zip",
+   "hash": "f5f530a898005173"
+  },
+  {
+   "id": "crystal-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-bluxycrystal-v1-4.zip",
+   "hash": "893e8dd57e10585a"
+  },
+  {
+   "id": "obsidian-bluxycrystal-v1-4",
+   "name": "BluxyCrystal v1.4",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-bluxycrystal-v1-4.zip",
+   "hash": "0bb2e93752a958cb"
+  },
+  {
+   "id": "deepslate-crystal-pink-32x",
+   "name": "Crystal Pink 32x",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-crystal-pink-32x.zip",
+   "hash": "ff1f08202334d3d9"
+  },
+  {
+   "id": "fire-crystal-pink-32x",
+   "name": "Crystal Pink 32x",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-crystal-pink-32x.zip",
+   "hash": "7a21ddb73d91cae3"
+  },
+  {
+   "id": "hud-crystal-pink-32x",
+   "name": "Crystal Pink 32x",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-crystal-pink-32x.zip",
+   "hash": "4c77311ec0657419"
+  },
+  {
+   "id": "inventory-crystal-pink-32x",
+   "name": "Crystal Pink 32x",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-crystal-pink-32x.zip",
+   "hash": "d469025ff4ecec99"
+  },
+  {
+   "id": "particles-crystal-pink-32x",
+   "name": "Crystal Pink 32x",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-crystal-pink-32x.zip",
+   "hash": "39517620a1a44f49"
+  },
+  {
+   "id": "armor-crystal-pink-32x",
+   "name": "Crystal Pink 32x",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-crystal-pink-32x.zip",
+   "hash": "c4c77ffbca247eff"
+  },
+  {
+   "id": "totem-crystal-pink-32x",
+   "name": "Crystal Pink 32x",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-crystal-pink-32x.zip",
+   "hash": "acbcc89a589634ef"
+  },
+  {
+   "id": "crystal-crystal-pink-32x",
+   "name": "Crystal Pink 32x",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-crystal-pink-32x.zip",
+   "hash": "7900ac0c2248c317"
+  },
+  {
+   "id": "anchor-crystal-pink-32x",
+   "name": "Crystal Pink 32x",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-crystal-pink-32x.zip",
+   "hash": "6295f2a48ebd29a3"
+  },
+  {
+   "id": "stone-egooyx-clean-texturepack",
+   "name": "EGOOyx Clean Texturepack",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-egooyx-clean-texturepack.zip",
+   "hash": "f10c795c866c82cf"
+  },
+  {
+   "id": "deepslate-egooyx-clean-texturepack",
+   "name": "EGOOyx Clean Texturepack",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-egooyx-clean-texturepack.zip",
+   "hash": "7e5755f219cdb5d9"
+  },
+  {
+   "id": "snow-egooyx-clean-texturepack",
+   "name": "EGOOyx Clean Texturepack",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-egooyx-clean-texturepack.zip",
+   "hash": "3c6ed9b411ff4240"
+  },
+  {
+   "id": "grass-egooyx-clean-texturepack",
+   "name": "EGOOyx Clean Texturepack",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-egooyx-clean-texturepack.zip",
+   "hash": "e1d2c4876259386d"
+  },
+  {
+   "id": "sky-egooyx-clean-texturepack",
+   "name": "EGOOyx Clean Texturepack",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-egooyx-clean-texturepack.zip",
+   "hash": "bca935a5bab01196"
+  },
+  {
+   "id": "fire-egooyx-clean-texturepack",
+   "name": "EGOOyx Clean Texturepack",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-egooyx-clean-texturepack.zip",
+   "hash": "27f3cf37b86f0cd3"
+  },
+  {
+   "id": "obsidian-egooyx-clean-texturepack",
+   "name": "EGOOyx Clean Texturepack",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-egooyx-clean-texturepack.zip",
+   "hash": "b773d41a13b9992d"
+  },
+  {
+   "id": "anchor-egooyx-clean-texturepack",
+   "name": "EGOOyx Clean Texturepack",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-egooyx-clean-texturepack.zip",
+   "hash": "b0cba2fb28b342de"
+  },
+  {
+   "id": "glowstone-egooyx-clean-texturepack",
+   "name": "EGOOyx Clean Texturepack",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-egooyx-clean-texturepack.zip",
+   "hash": "2b1ff97a379968b8"
+  },
+  {
+   "id": "snow-evantii-x-dagga",
+   "name": "Evantii x Dagga",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-evantii-x-dagga.zip",
+   "hash": "72bc6fd851490f1b"
+  },
+  {
+   "id": "grass-evantii-x-dagga",
+   "name": "Evantii x Dagga",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-evantii-x-dagga.zip",
+   "hash": "120d8af0258cf2b1"
+  },
+  {
+   "id": "fire-evantii-x-dagga",
+   "name": "Evantii x Dagga",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-evantii-x-dagga.zip",
+   "hash": "84ab8bc9175cf98b"
+  },
+  {
+   "id": "sword-evantii-x-dagga",
+   "name": "Evantii x Dagga",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-evantii-x-dagga.zip",
+   "hash": "193caceb1524de4f"
+  },
+  {
+   "id": "diamond-sword-evantii-x-dagga",
+   "name": "Evantii x Dagga",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-evantii-x-dagga.zip",
+   "hash": "f11ddf83a1274255"
+  },
+  {
+   "id": "netherite-sword-evantii-x-dagga",
+   "name": "Evantii x Dagga",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-evantii-x-dagga.zip",
+   "hash": "20b9f26291ecca60"
+  },
+  {
+   "id": "crystal-evantii-x-dagga",
+   "name": "Evantii x Dagga",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-evantii-x-dagga.zip",
+   "hash": "7ea333bc910c2e22"
+  },
+  {
+   "id": "anchor-evantii-x-dagga",
+   "name": "Evantii x Dagga",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-evantii-x-dagga.zip",
+   "hash": "d6f04f6edb801049"
+  },
+  {
+   "id": "pearl-evantii-x-dagga",
+   "name": "Evantii x Dagga",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-evantii-x-dagga.zip",
+   "hash": "982a481e58ab3d6d"
+  },
+  {
+   "id": "bow-evantii-x-dagga",
+   "name": "Evantii x Dagga",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-evantii-x-dagga.zip",
+   "hash": "1626d2f09c7c375e"
+  },
+  {
+   "id": "stone-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-flowtives-150k-dark-blue.zip",
+   "hash": "219fd4661bcda432"
+  },
+  {
+   "id": "deepslate-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-flowtives-150k-dark-blue.zip",
+   "hash": "c2e9c8181954668e"
+  },
+  {
+   "id": "snow-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-flowtives-150k-dark-blue.zip",
+   "hash": "0ed121e7aae139ad"
+  },
+  {
+   "id": "fire-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-flowtives-150k-dark-blue.zip",
+   "hash": "0d10d740defa73ab"
+  },
+  {
+   "id": "hud-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-flowtives-150k-dark-blue.zip",
+   "hash": "c352704dc0b6ad69"
+  },
+  {
+   "id": "inventory-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-flowtives-150k-dark-blue.zip",
+   "hash": "f8ba0490451d9861"
+  },
+  {
+   "id": "particles-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-flowtives-150k-dark-blue.zip",
+   "hash": "1e5eca04df1263a1"
+  },
+  {
+   "id": "sword-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-flowtives-150k-dark-blue.zip",
+   "hash": "5b619d6ed1f042a7"
+  },
+  {
+   "id": "axe-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-flowtives-150k-dark-blue.zip",
+   "hash": "8e5bb1419a00ce6e"
+  },
+  {
+   "id": "pickaxe-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-flowtives-150k-dark-blue.zip",
+   "hash": "d5701f1bc9c49b2b"
+  },
+  {
+   "id": "armor-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-flowtives-150k-dark-blue.zip",
+   "hash": "5ade045519b4049c"
+  },
+  {
+   "id": "diamond-sword-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-flowtives-150k-dark-blue.zip",
+   "hash": "acab003c098c5c7c"
+  },
+  {
+   "id": "netherite-sword-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-flowtives-150k-dark-blue.zip",
+   "hash": "d3cf1eb2224feaf8"
+  },
+  {
+   "id": "diamond-armor-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-flowtives-150k-dark-blue.zip",
+   "hash": "52d157369e49e9ed"
+  },
+  {
+   "id": "netherite-armor-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-flowtives-150k-dark-blue.zip",
+   "hash": "8588218a1dfe8b9d"
+  },
+  {
+   "id": "crystal-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-flowtives-150k-dark-blue.zip",
+   "hash": "7c054b88f2c02f4b"
+  },
+  {
+   "id": "glowstone-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-flowtives-150k-dark-blue.zip",
+   "hash": "734caa5555a70cd7"
+  },
+  {
+   "id": "gap-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-flowtives-150k-dark-blue.zip",
+   "hash": "016e6f490ede5073"
+  },
+  {
+   "id": "pearl-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-flowtives-150k-dark-blue.zip",
+   "hash": "9545ae1f98f099ff"
+  },
+  {
+   "id": "potion-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "POTION",
+   "author": "tonqx",
+   "file": "styles/POTION/potion-flowtives-150k-dark-blue.zip",
+   "hash": "4cc84082d968a4ff"
+  },
+  {
+   "id": "xp-flowtives-150k-dark-blue",
+   "name": "Flowtives 150k - Dark Blue",
+   "category": "XP",
+   "author": "tonqx",
+   "file": "styles/XP/xp-flowtives-150k-dark-blue.zip",
+   "hash": "3d6458ba94e0d215"
+  },
+  {
+   "id": "fire-gqcheq7",
+   "name": "GqchEq7",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-gqcheq7.zip",
+   "hash": "cd8efe54f4346e43"
+  },
+  {
+   "id": "particles-gqcheq7",
+   "name": "GqchEq7",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-gqcheq7.zip",
+   "hash": "d58f2b3bb4b074bd"
+  },
+  {
+   "id": "crystal-gqcheq7",
+   "name": "GqchEq7",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-gqcheq7.zip",
+   "hash": "8b55b666a8602e4b"
+  },
+  {
+   "id": "stone-janekv",
+   "name": "Janekv",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-janekv.zip",
+   "hash": "97c8e28914d50938"
+  },
+  {
+   "id": "deepslate-janekv",
+   "name": "Janekv",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-janekv.zip",
+   "hash": "3acdee2b537fa110"
+  },
+  {
+   "id": "fire-janekv",
+   "name": "Janekv",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-janekv.zip",
+   "hash": "c06ff77973bf66bd"
+  },
+  {
+   "id": "hud-janekv",
+   "name": "Janekv",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-janekv.zip",
+   "hash": "d185880349cc0e28"
+  },
+  {
+   "id": "inventory-janekv",
+   "name": "Janekv",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-janekv.zip",
+   "hash": "aede910cfbe6c4f6"
+  },
+  {
+   "id": "particles-janekv",
+   "name": "Janekv",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-janekv.zip",
+   "hash": "2732d94875c7b45a"
+  },
+  {
+   "id": "armor-janekv",
+   "name": "Janekv",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-janekv.zip",
+   "hash": "2d5cf588fdc2f204"
+  },
+  {
+   "id": "diamond-armor-janekv",
+   "name": "Janekv",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-janekv.zip",
+   "hash": "201e0422e61b7513"
+  },
+  {
+   "id": "netherite-armor-janekv",
+   "name": "Janekv",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-janekv.zip",
+   "hash": "f63368a65eeef174"
+  },
+  {
+   "id": "obsidian-janekv",
+   "name": "Janekv",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-janekv.zip",
+   "hash": "85773023b2a18fb5"
+  },
+  {
+   "id": "bow-janekv",
+   "name": "Janekv",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-janekv.zip",
+   "hash": "4aa6172683250030"
+  },
+  {
+   "id": "stone-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-kesie-optimal.zip",
+   "hash": "5db1a53fa60dab98"
+  },
+  {
+   "id": "deepslate-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-kesie-optimal.zip",
+   "hash": "ead4b3d6b2cefd21"
+  },
+  {
+   "id": "snow-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-kesie-optimal.zip",
+   "hash": "ec60000a152763d3"
+  },
+  {
+   "id": "grass-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-kesie-optimal.zip",
+   "hash": "5835e10e10369fff"
+  },
+  {
+   "id": "fire-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-kesie-optimal.zip",
+   "hash": "3d5c999f7062acb9"
+  },
+  {
+   "id": "hud-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-kesie-optimal.zip",
+   "hash": "232c4538b9795f32"
+  },
+  {
+   "id": "inventory-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-kesie-optimal.zip",
+   "hash": "24a5b910878f01c1"
+  },
+  {
+   "id": "particles-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-kesie-optimal.zip",
+   "hash": "da87f5e5b1668082"
+  },
+  {
+   "id": "axe-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-kesie-optimal.zip",
+   "hash": "df0c6a7f7ceeccc1"
+  },
+  {
+   "id": "pickaxe-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-kesie-optimal.zip",
+   "hash": "aac9ebbbe4e973af"
+  },
+  {
+   "id": "mace-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "MACE",
+   "author": "tonqx",
+   "file": "styles/MACE/mace-kesie-optimal.zip",
+   "hash": "d96d99783f60ce81"
+  },
+  {
+   "id": "armor-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-kesie-optimal.zip",
+   "hash": "6c745279c5e1bfa5"
+  },
+  {
+   "id": "netherite-sword-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-kesie-optimal.zip",
+   "hash": "662752f92fbd8846"
+  },
+  {
+   "id": "shield-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-kesie-optimal.zip",
+   "hash": "3252e51ec7ef8942"
+  },
+  {
+   "id": "totem-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-kesie-optimal.zip",
+   "hash": "6333f6a874fa17d4"
+  },
+  {
+   "id": "crystal-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-kesie-optimal.zip",
+   "hash": "d4b19aac233ebbf1"
+  },
+  {
+   "id": "obsidian-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-kesie-optimal.zip",
+   "hash": "b5f0a790d49b0c10"
+  },
+  {
+   "id": "anchor-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-kesie-optimal.zip",
+   "hash": "08acb777f858f453"
+  },
+  {
+   "id": "glowstone-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-kesie-optimal.zip",
+   "hash": "798f3a0bf93e76e9"
+  },
+  {
+   "id": "gap-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-kesie-optimal.zip",
+   "hash": "5099659a90baa40a"
+  },
+  {
+   "id": "pearl-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-kesie-optimal.zip",
+   "hash": "19f30f957a9bb4b4"
+  },
+  {
+   "id": "xp-kesie-optimal",
+   "name": "Kesie Optimal",
+   "category": "XP",
+   "author": "tonqx",
+   "file": "styles/XP/xp-kesie-optimal.zip",
+   "hash": "9441bd570e73584d"
+  },
+  {
+   "id": "grass-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-kesu-main-1-21-1.zip",
+   "hash": "9b94c0e1748755e5"
+  },
+  {
+   "id": "fire-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-kesu-main-1-21-1.zip",
+   "hash": "d36adf456dcbda72"
+  },
+  {
+   "id": "particles-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-kesu-main-1-21-1.zip",
+   "hash": "be7ec4a5e52b6ae4"
+  },
+  {
+   "id": "axe-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-kesu-main-1-21-1.zip",
+   "hash": "cc866c274d354748"
+  },
+  {
+   "id": "pickaxe-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-kesu-main-1-21-1.zip",
+   "hash": "470d5fb87604a020"
+  },
+  {
+   "id": "mace-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "MACE",
+   "author": "tonqx",
+   "file": "styles/MACE/mace-kesu-main-1-21-1.zip",
+   "hash": "ff56bcd762f49e0f"
+  },
+  {
+   "id": "armor-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-kesu-main-1-21-1.zip",
+   "hash": "8de4ff34e9af135d"
+  },
+  {
+   "id": "diamond-sword-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-kesu-main-1-21-1.zip",
+   "hash": "d3d4e8c3880ac6ff"
+  },
+  {
+   "id": "diamond-armor-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-kesu-main-1-21-1.zip",
+   "hash": "92c8644a06b140e1"
+  },
+  {
+   "id": "totem-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-kesu-main-1-21-1.zip",
+   "hash": "95c5d10eca6aac68"
+  },
+  {
+   "id": "crystal-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-kesu-main-1-21-1.zip",
+   "hash": "730c53487c026781"
+  },
+  {
+   "id": "anchor-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-kesu-main-1-21-1.zip",
+   "hash": "a4b0b753d4e57ae1"
+  },
+  {
+   "id": "glowstone-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-kesu-main-1-21-1.zip",
+   "hash": "1146f623bfa27549"
+  },
+  {
+   "id": "pearl-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-kesu-main-1-21-1.zip",
+   "hash": "df52a59ba956b932"
+  },
+  {
+   "id": "bow-kesu-main-1-21-1",
+   "name": "Kesu_Main_1.21_1",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-kesu-main-1-21-1.zip",
+   "hash": "aae3d4f9c37733e1"
+  },
+  {
+   "id": "stone-octryx-v1",
+   "name": "Octryx V1",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-octryx-v1.zip",
+   "hash": "025e2c4afaf277bf"
+  },
+  {
+   "id": "deepslate-octryx-v1",
+   "name": "Octryx V1",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-octryx-v1.zip",
+   "hash": "3d88177c64b2436c"
+  },
+  {
+   "id": "snow-octryx-v1",
+   "name": "Octryx V1",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-octryx-v1.zip",
+   "hash": "4c4e46c9d2306676"
+  },
+  {
+   "id": "grass-octryx-v1",
+   "name": "Octryx V1",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-octryx-v1.zip",
+   "hash": "ee9aeb0242af42e2"
+  },
+  {
+   "id": "sky-octryx-v1",
+   "name": "Octryx V1",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-octryx-v1.zip",
+   "hash": "3938d439f30cae79"
+  },
+  {
+   "id": "fire-octryx-v1",
+   "name": "Octryx V1",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-octryx-v1.zip",
+   "hash": "df2a6952263973c8"
+  },
+  {
+   "id": "hud-octryx-v1",
+   "name": "Octryx V1",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-octryx-v1.zip",
+   "hash": "f92d6ac97481afe9"
+  },
+  {
+   "id": "inventory-octryx-v1",
+   "name": "Octryx V1",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-octryx-v1.zip",
+   "hash": "049365f3c183ffb0"
+  },
+  {
+   "id": "axe-octryx-v1",
+   "name": "Octryx V1",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-octryx-v1.zip",
+   "hash": "968d8db52474e9f2"
+  },
+  {
+   "id": "pickaxe-octryx-v1",
+   "name": "Octryx V1",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-octryx-v1.zip",
+   "hash": "bd32db4d88893bc4"
+  },
+  {
+   "id": "armor-octryx-v1",
+   "name": "Octryx V1",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-octryx-v1.zip",
+   "hash": "782df4c69d46a684"
+  },
+  {
+   "id": "diamond-sword-octryx-v1",
+   "name": "Octryx V1",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-octryx-v1.zip",
+   "hash": "294a9aeec8b54a0b"
+  },
+  {
+   "id": "diamond-armor-octryx-v1",
+   "name": "Octryx V1",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-octryx-v1.zip",
+   "hash": "161304abff13d6b8"
+  },
+  {
+   "id": "obsidian-octryx-v1",
+   "name": "Octryx V1",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-octryx-v1.zip",
+   "hash": "6217b03dde59228f"
+  },
+  {
+   "id": "anchor-octryx-v1",
+   "name": "Octryx V1",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-octryx-v1.zip",
+   "hash": "3b858401914f479c"
+  },
+  {
+   "id": "glowstone-octryx-v1",
+   "name": "Octryx V1",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-octryx-v1.zip",
+   "hash": "a8c5d2d4d7852e96"
+  },
+  {
+   "id": "snow-swight-v3",
+   "name": "Swight V3",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-swight-v3.zip",
+   "hash": "827dca7c4201cc77"
+  },
+  {
+   "id": "grass-swight-v3",
+   "name": "Swight V3",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-swight-v3.zip",
+   "hash": "e9efee9c73e12760"
+  },
+  {
+   "id": "sky-swight-v3",
+   "name": "Swight V3",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-swight-v3.zip",
+   "hash": "62e3fd0c0ed93d62"
+  },
+  {
+   "id": "fire-swight-v3",
+   "name": "Swight V3",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-swight-v3.zip",
+   "hash": "73ccd279ee42aae1"
+  },
+  {
+   "id": "hud-swight-v3",
+   "name": "Swight V3",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-swight-v3.zip",
+   "hash": "86e308c50776c2ed"
+  },
+  {
+   "id": "inventory-swight-v3",
+   "name": "Swight V3",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-swight-v3.zip",
+   "hash": "90cb3109cf404a40"
+  },
+  {
+   "id": "particles-swight-v3",
+   "name": "Swight V3",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-swight-v3.zip",
+   "hash": "13bfee5d8e0a67cc"
+  },
+  {
+   "id": "sword-swight-v3",
+   "name": "Swight V3",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-swight-v3.zip",
+   "hash": "b34a5a3a630a584e"
+  },
+  {
+   "id": "axe-swight-v3",
+   "name": "Swight V3",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-swight-v3.zip",
+   "hash": "4a2d19851750365c"
+  },
+  {
+   "id": "pickaxe-swight-v3",
+   "name": "Swight V3",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-swight-v3.zip",
+   "hash": "251dfce39d770865"
+  },
+  {
+   "id": "armor-swight-v3",
+   "name": "Swight V3",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-swight-v3.zip",
+   "hash": "7bd46b016d39aca4"
+  },
+  {
+   "id": "diamond-sword-swight-v3",
+   "name": "Swight V3",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-swight-v3.zip",
+   "hash": "d6bc365a25b76ed7"
+  },
+  {
+   "id": "netherite-sword-swight-v3",
+   "name": "Swight V3",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-swight-v3.zip",
+   "hash": "b4f1dd26e5cb29a5"
+  },
+  {
+   "id": "diamond-armor-swight-v3",
+   "name": "Swight V3",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-swight-v3.zip",
+   "hash": "19c01becf06776d7"
+  },
+  {
+   "id": "netherite-armor-swight-v3",
+   "name": "Swight V3",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-swight-v3.zip",
+   "hash": "9261e865bdd31951"
+  },
+  {
+   "id": "shield-swight-v3",
+   "name": "Swight V3",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-swight-v3.zip",
+   "hash": "6090cd78ac092132"
+  },
+  {
+   "id": "totem-swight-v3",
+   "name": "Swight V3",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-swight-v3.zip",
+   "hash": "12d86b0e38c6e507"
+  },
+  {
+   "id": "glowstone-swight-v3",
+   "name": "Swight V3",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-swight-v3.zip",
+   "hash": "72c8931567e7e98e"
+  },
+  {
+   "id": "gap-swight-v3",
+   "name": "Swight V3",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-swight-v3.zip",
+   "hash": "bbd1f1e06ebedb33"
+  },
+  {
+   "id": "pearl-swight-v3",
+   "name": "Swight V3",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-swight-v3.zip",
+   "hash": "7bec9e59027b61cd"
+  },
+  {
+   "id": "potion-swight-v3",
+   "name": "Swight V3",
+   "category": "POTION",
+   "author": "tonqx",
+   "file": "styles/POTION/potion-swight-v3.zip",
+   "hash": "bc18b9d4c48c7699"
+  },
+  {
+   "id": "bow-swight-v3",
+   "name": "Swight V3",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-swight-v3.zip",
+   "hash": "0597be44f94d28f0"
+  },
+  {
+   "id": "xp-swight-v3",
+   "name": "Swight V3",
+   "category": "XP",
+   "author": "tonqx",
+   "file": "styles/XP/xp-swight-v3.zip",
+   "hash": "4b9b4f5ddd33d103"
+  },
+  {
+   "id": "stone-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-tryh4rdd-pack-red.zip",
+   "hash": "bed5016d9094e817"
+  },
+  {
+   "id": "deepslate-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-tryh4rdd-pack-red.zip",
+   "hash": "23fa9ef93338d02b"
+  },
+  {
+   "id": "snow-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-tryh4rdd-pack-red.zip",
+   "hash": "ea9b4458569b1a67"
+  },
+  {
+   "id": "grass-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-tryh4rdd-pack-red.zip",
+   "hash": "08d6a7c90cef59ed"
+  },
+  {
+   "id": "sky-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-tryh4rdd-pack-red.zip",
+   "hash": "fa122f58841b68d8"
+  },
+  {
+   "id": "fire-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-tryh4rdd-pack-red.zip",
+   "hash": "4ebd6c69027c8cb3"
+  },
+  {
+   "id": "hud-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-tryh4rdd-pack-red.zip",
+   "hash": "658c27b78d716856"
+  },
+  {
+   "id": "inventory-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-tryh4rdd-pack-red.zip",
+   "hash": "8c2d8e8675ea3854"
+  },
+  {
+   "id": "particles-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-tryh4rdd-pack-red.zip",
+   "hash": "d340951fc49f04bf"
+  },
+  {
+   "id": "sword-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-tryh4rdd-pack-red.zip",
+   "hash": "ae2b57663be22196"
+  },
+  {
+   "id": "axe-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-tryh4rdd-pack-red.zip",
+   "hash": "1a948fc5e210f47c"
+  },
+  {
+   "id": "pickaxe-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-tryh4rdd-pack-red.zip",
+   "hash": "2d73b80623beab75"
+  },
+  {
+   "id": "armor-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-tryh4rdd-pack-red.zip",
+   "hash": "196349b0be7e0fa3"
+  },
+  {
+   "id": "diamond-sword-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-tryh4rdd-pack-red.zip",
+   "hash": "4c26d88d1bb74b55"
+  },
+  {
+   "id": "diamond-armor-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-tryh4rdd-pack-red.zip",
+   "hash": "929b05ee4445dfc6"
+  },
+  {
+   "id": "netherite-armor-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-tryh4rdd-pack-red.zip",
+   "hash": "2341abbb04d561a3"
+  },
+  {
+   "id": "shield-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-tryh4rdd-pack-red.zip",
+   "hash": "88ff2089f4f41626"
+  },
+  {
+   "id": "obsidian-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-tryh4rdd-pack-red.zip",
+   "hash": "bf6cb75711380a79"
+  },
+  {
+   "id": "anchor-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-tryh4rdd-pack-red.zip",
+   "hash": "2bb3420c53af2986"
+  },
+  {
+   "id": "glowstone-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-tryh4rdd-pack-red.zip",
+   "hash": "e9d42fb51ece0b88"
+  },
+  {
+   "id": "gap-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-tryh4rdd-pack-red.zip",
+   "hash": "80330a50bc507281"
+  },
+  {
+   "id": "pearl-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-tryh4rdd-pack-red.zip",
+   "hash": "ecef86a36fb92045"
+  },
+  {
+   "id": "bow-tryh4rdd-pack-red",
+   "name": "TRYH4RDD PACK RED",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-tryh4rdd-pack-red.zip",
+   "hash": "9cadd12887b31aca"
+  },
+  {
+   "id": "stone-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-tryh4rdd-blue.zip",
+   "hash": "f10378a97b39c825"
+  },
+  {
+   "id": "deepslate-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-tryh4rdd-blue.zip",
+   "hash": "b4a066ba8ad98f8f"
+  },
+  {
+   "id": "snow-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-tryh4rdd-blue.zip",
+   "hash": "2766552e42681a14"
+  },
+  {
+   "id": "grass-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-tryh4rdd-blue.zip",
+   "hash": "349890b01ab8d867"
+  },
+  {
+   "id": "fire-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-tryh4rdd-blue.zip",
+   "hash": "2a1bbcb34ea46418"
+  },
+  {
+   "id": "hud-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-tryh4rdd-blue.zip",
+   "hash": "7218f32d47d0476b"
+  },
+  {
+   "id": "inventory-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-tryh4rdd-blue.zip",
+   "hash": "720cfaa4262ee97c"
+  },
+  {
+   "id": "particles-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-tryh4rdd-blue.zip",
+   "hash": "bedaaf9c71a3329c"
+  },
+  {
+   "id": "sword-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-tryh4rdd-blue.zip",
+   "hash": "36fc4f73be92f3e0"
+  },
+  {
+   "id": "axe-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-tryh4rdd-blue.zip",
+   "hash": "3a4b943e340e77a3"
+  },
+  {
+   "id": "pickaxe-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-tryh4rdd-blue.zip",
+   "hash": "242cb1b19bf05d8b"
+  },
+  {
+   "id": "armor-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-tryh4rdd-blue.zip",
+   "hash": "97604d29d23cd840"
+  },
+  {
+   "id": "diamond-sword-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-tryh4rdd-blue.zip",
+   "hash": "c7d88f9cc86bdf3c"
+  },
+  {
+   "id": "netherite-sword-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-tryh4rdd-blue.zip",
+   "hash": "eb5b03c86d1d9a58"
+  },
+  {
+   "id": "diamond-armor-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-tryh4rdd-blue.zip",
+   "hash": "1df3ec520c79de32"
+  },
+  {
+   "id": "netherite-armor-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-tryh4rdd-blue.zip",
+   "hash": "d27cb333795c3c79"
+  },
+  {
+   "id": "shield-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-tryh4rdd-blue.zip",
+   "hash": "a0b8cb3fc67b4b83"
+  },
+  {
+   "id": "totem-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-tryh4rdd-blue.zip",
+   "hash": "21a3031cf1aa675d"
+  },
+  {
+   "id": "crystal-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-tryh4rdd-blue.zip",
+   "hash": "83fe5d211ed44afc"
+  },
+  {
+   "id": "obsidian-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-tryh4rdd-blue.zip",
+   "hash": "fd0273da08f0eb1e"
+  },
+  {
+   "id": "anchor-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-tryh4rdd-blue.zip",
+   "hash": "0dc6fe4b9eaa4ecc"
+  },
+  {
+   "id": "glowstone-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-tryh4rdd-blue.zip",
+   "hash": "c9ae1a81f1a3aa59"
+  },
+  {
+   "id": "gap-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-tryh4rdd-blue.zip",
+   "hash": "eb409017b78f71e9"
+  },
+  {
+   "id": "pearl-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-tryh4rdd-blue.zip",
+   "hash": "eb9bdc14efbb95bf"
+  },
+  {
+   "id": "potion-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "POTION",
+   "author": "tonqx",
+   "file": "styles/POTION/potion-tryh4rdd-blue.zip",
+   "hash": "ff3a0bdea9cbb976"
+  },
+  {
+   "id": "bow-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-tryh4rdd-blue.zip",
+   "hash": "5cd583bff700156c"
+  },
+  {
+   "id": "xp-tryh4rdd-blue",
+   "name": "Tryh4rdd Blue",
+   "category": "XP",
+   "author": "tonqx",
+   "file": "styles/XP/xp-tryh4rdd-blue.zip",
+   "hash": "a42ec85a66480830"
+  },
+  {
+   "id": "diamond-armor-tung-tung-tung-sahur",
+   "name": "Tung Tung Tung Sahur",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-tung-tung-tung-sahur.zip",
+   "hash": "579d5c2b6b88106c"
+  },
+  {
+   "id": "netherite-armor-tung-tung-tung-sahur",
+   "name": "Tung Tung Tung Sahur",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-tung-tung-tung-sahur.zip",
+   "hash": "5bbc4e80da44b905"
+  },
+  {
+   "id": "stone-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-vanillaplus-v2-3d-crystal.zip",
+   "hash": "8beda18f2a257b6a"
+  },
+  {
+   "id": "deepslate-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-vanillaplus-v2-3d-crystal.zip",
+   "hash": "edb1026b2124125b"
+  },
+  {
+   "id": "snow-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-vanillaplus-v2-3d-crystal.zip",
+   "hash": "946dd01458e03537"
+  },
+  {
+   "id": "sky-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-vanillaplus-v2-3d-crystal.zip",
+   "hash": "6b1f166035ee434e"
+  },
+  {
+   "id": "fire-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-vanillaplus-v2-3d-crystal.zip",
+   "hash": "b97a75ffb1a132fc"
+  },
+  {
+   "id": "hud-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-vanillaplus-v2-3d-crystal.zip",
+   "hash": "59c0992ad99db23d"
+  },
+  {
+   "id": "inventory-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-vanillaplus-v2-3d-crystal.zip",
+   "hash": "8f1f3893ca4ef223"
+  },
+  {
+   "id": "particles-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-vanillaplus-v2-3d-crystal.zip",
+   "hash": "22b6f8dee1ecf12c"
+  },
+  {
+   "id": "sword-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-vanillaplus-v2-3d-crystal.zip",
+   "hash": "aed54564a046e1f2"
+  },
+  {
+   "id": "axe-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-vanillaplus-v2-3d-crystal.zip",
+   "hash": "4f42486f0cd500cc"
+  },
+  {
+   "id": "pickaxe-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-vanillaplus-v2-3d-crystal.zip",
+   "hash": "5710cc940c4c2664"
+  },
+  {
+   "id": "armor-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-vanillaplus-v2-3d-crystal.zip",
+   "hash": "8b23bdb05c9ed459"
+  },
+  {
+   "id": "diamond-sword-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-vanillaplus-v2-3d-crystal.zip",
+   "hash": "184da0fd02d578d3"
+  },
+  {
+   "id": "netherite-sword-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-vanillaplus-v2-3d-crystal.zip",
+   "hash": "dd05f0646fc754e9"
+  },
+  {
+   "id": "diamond-armor-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-vanillaplus-v2-3d-crystal.zip",
+   "hash": "3b2cdaf7643b260b"
+  },
+  {
+   "id": "netherite-armor-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-vanillaplus-v2-3d-crystal.zip",
+   "hash": "bb7c85c56289b1ff"
+  },
+  {
+   "id": "shield-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-vanillaplus-v2-3d-crystal.zip",
+   "hash": "00b9b6c26f9ba537"
+  },
+  {
+   "id": "totem-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-vanillaplus-v2-3d-crystal.zip",
+   "hash": "a177cf9794b67966"
+  },
+  {
+   "id": "crystal-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-vanillaplus-v2-3d-crystal.zip",
+   "hash": "1ab3c3d1d384248c"
+  },
+  {
+   "id": "obsidian-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-vanillaplus-v2-3d-crystal.zip",
+   "hash": "059aad292fc55a0c"
+  },
+  {
+   "id": "anchor-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-vanillaplus-v2-3d-crystal.zip",
+   "hash": "820e97ea167d0f90"
+  },
+  {
+   "id": "gap-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-vanillaplus-v2-3d-crystal.zip",
+   "hash": "bd4ebec9c5f6339f"
+  },
+  {
+   "id": "pearl-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-vanillaplus-v2-3d-crystal.zip",
+   "hash": "68efd8462e3d5d77"
+  },
+  {
+   "id": "potion-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "POTION",
+   "author": "tonqx",
+   "file": "styles/POTION/potion-vanillaplus-v2-3d-crystal.zip",
+   "hash": "68e2331d2061ffef"
+  },
+  {
+   "id": "bow-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-vanillaplus-v2-3d-crystal.zip",
+   "hash": "a94ac9495c1664c6"
+  },
+  {
+   "id": "xp-vanillaplus-v2-3d-crystal",
+   "name": "VanillaPlus_V2_3D_Crystal",
+   "category": "XP",
+   "author": "tonqx",
+   "file": "styles/XP/xp-vanillaplus-v2-3d-crystal.zip",
+   "hash": "894d72351bb82e24"
+  },
+  {
+   "id": "grass-vantwalk",
+   "name": "VantWalk",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-vantwalk.zip",
+   "hash": "bf60aea133cd7108"
+  },
+  {
+   "id": "fire-vantwalk",
+   "name": "VantWalk",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-vantwalk.zip",
+   "hash": "bb06a12434024ca4"
+  },
+  {
+   "id": "mace-vantwalk",
+   "name": "VantWalk",
+   "category": "MACE",
+   "author": "tonqx",
+   "file": "styles/MACE/mace-vantwalk.zip",
+   "hash": "8e97b51605958104"
+  },
+  {
+   "id": "pearl-vantwalk",
+   "name": "VantWalk",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-vantwalk.zip",
+   "hash": "6b1ff295dd7f895a"
+  },
+  {
+   "id": "snow-07",
+   "name": "_07_",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-07.zip",
+   "hash": "091c797f5c64cf39"
+  },
+  {
+   "id": "sky-07",
+   "name": "_07_",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-07.zip",
+   "hash": "27fce684910d14db"
+  },
+  {
+   "id": "fire-07",
+   "name": "_07_",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-07.zip",
+   "hash": "f062c3b3d7923e1d"
+  },
+  {
+   "id": "hud-07",
+   "name": "_07_",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-07.zip",
+   "hash": "a0e7c89d6bb19b1e"
+  },
+  {
+   "id": "inventory-07",
+   "name": "_07_",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-07.zip",
+   "hash": "128236f6526fdd36"
+  },
+  {
+   "id": "sword-07",
+   "name": "_07_",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-07.zip",
+   "hash": "3296e272f6912a1b"
+  },
+  {
+   "id": "shield-07",
+   "name": "_07_",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-07.zip",
+   "hash": "791252bc77d488ee"
+  },
+  {
+   "id": "crystal-07",
+   "name": "_07_",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-07.zip",
+   "hash": "b8995db9a23e6903"
+  },
+  {
+   "id": "anchor-07",
+   "name": "_07_",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-07.zip",
+   "hash": "a6e7e735dd5c2f28"
+  },
+  {
+   "id": "glowstone-07",
+   "name": "_07_",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-07.zip",
+   "hash": "1c05031e35e7010e"
+  },
+  {
+   "id": "pearl-07",
+   "name": "_07_",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-07.zip",
+   "hash": "d66e6fd143c7affc"
+  },
+  {
+   "id": "potion-07",
+   "name": "_07_",
+   "category": "POTION",
+   "author": "tonqx",
+   "file": "styles/POTION/potion-07.zip",
+   "hash": "d0814acb0ebc487e"
+  },
+  {
+   "id": "deepslate-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-bauloo-privat.zip",
+   "hash": "6b8ade079142011b"
+  },
+  {
+   "id": "grass-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-bauloo-privat.zip",
+   "hash": "1cb5793a4106482e"
+  },
+  {
+   "id": "sky-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-bauloo-privat.zip",
+   "hash": "39c7451c8efc172a"
+  },
+  {
+   "id": "fire-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-bauloo-privat.zip",
+   "hash": "b44d7bf2e23a08ac"
+  },
+  {
+   "id": "hud-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-bauloo-privat.zip",
+   "hash": "8065c9d256da5f56"
+  },
+  {
+   "id": "particles-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-bauloo-privat.zip",
+   "hash": "b7502459036cd115"
+  },
+  {
+   "id": "axe-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-bauloo-privat.zip",
+   "hash": "280971b6de92859b"
+  },
+  {
+   "id": "pickaxe-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-bauloo-privat.zip",
+   "hash": "c931f05f718864e5"
+  },
+  {
+   "id": "armor-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-bauloo-privat.zip",
+   "hash": "a9d478f6ddf412b3"
+  },
+  {
+   "id": "diamond-sword-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-bauloo-privat.zip",
+   "hash": "3f2111d7168c0faf"
+  },
+  {
+   "id": "netherite-sword-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-bauloo-privat.zip",
+   "hash": "0ad59f2fcfc9d732"
+  },
+  {
+   "id": "totem-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-bauloo-privat.zip",
+   "hash": "b94d837c5c1190e2"
+  },
+  {
+   "id": "obsidian-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-bauloo-privat.zip",
+   "hash": "b43c200ac65e0dd3"
+  },
+  {
+   "id": "anchor-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-bauloo-privat.zip",
+   "hash": "a8e1629097766c82"
+  },
+  {
+   "id": "glowstone-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-bauloo-privat.zip",
+   "hash": "7e2e9d15d3a29af3"
+  },
+  {
+   "id": "gap-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-bauloo-privat.zip",
+   "hash": "1daba4fb742e3768"
+  },
+  {
+   "id": "pearl-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-bauloo-privat.zip",
+   "hash": "955a61ee16446b15"
+  },
+  {
+   "id": "potion-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "POTION",
+   "author": "tonqx",
+   "file": "styles/POTION/potion-bauloo-privat.zip",
+   "hash": "349a36d56fc0a62c"
+  },
+  {
+   "id": "bow-bauloo-privat",
+   "name": "bauloo privat",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-bauloo-privat.zip",
+   "hash": "a5c0d54efa6e95c3"
+  },
+  {
+   "id": "stone-cew-pink",
+   "name": "cew pink",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-cew-pink.zip",
+   "hash": "6797c0cdcd387abe"
+  },
+  {
+   "id": "snow-cew-pink",
+   "name": "cew pink",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-cew-pink.zip",
+   "hash": "d163e8737065de53"
+  },
+  {
+   "id": "grass-cew-pink",
+   "name": "cew pink",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-cew-pink.zip",
+   "hash": "bcb494574b3fb42d"
+  },
+  {
+   "id": "sky-cew-pink",
+   "name": "cew pink",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-cew-pink.zip",
+   "hash": "4791a3e7afbf31ba"
+  },
+  {
+   "id": "fire-cew-pink",
+   "name": "cew pink",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-cew-pink.zip",
+   "hash": "d82c7df1049ee0bd"
+  },
+  {
+   "id": "hud-cew-pink",
+   "name": "cew pink",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-cew-pink.zip",
+   "hash": "18ad14451ab27933"
+  },
+  {
+   "id": "inventory-cew-pink",
+   "name": "cew pink",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-cew-pink.zip",
+   "hash": "d49eb792a72e366f"
+  },
+  {
+   "id": "sword-cew-pink",
+   "name": "cew pink",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-cew-pink.zip",
+   "hash": "0dede2d729d2c12b"
+  },
+  {
+   "id": "axe-cew-pink",
+   "name": "cew pink",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-cew-pink.zip",
+   "hash": "dcb764a8856c3b17"
+  },
+  {
+   "id": "pickaxe-cew-pink",
+   "name": "cew pink",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-cew-pink.zip",
+   "hash": "0b9cc91dcfb5b43a"
+  },
+  {
+   "id": "armor-cew-pink",
+   "name": "cew pink",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-cew-pink.zip",
+   "hash": "9a0bd530cdf3b697"
+  },
+  {
+   "id": "diamond-sword-cew-pink",
+   "name": "cew pink",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-cew-pink.zip",
+   "hash": "ce14d38ea554cb6f"
+  },
+  {
+   "id": "diamond-armor-cew-pink",
+   "name": "cew pink",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-cew-pink.zip",
+   "hash": "2c84333c0ce3bf86"
+  },
+  {
+   "id": "obsidian-cew-pink",
+   "name": "cew pink",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-cew-pink.zip",
+   "hash": "e16a03bbee731696"
+  },
+  {
+   "id": "anchor-cew-pink",
+   "name": "cew pink",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-cew-pink.zip",
+   "hash": "c9ee78ba09f99d50"
+  },
+  {
+   "id": "glowstone-cew-pink",
+   "name": "cew pink",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-cew-pink.zip",
+   "hash": "d53dd7f8cd4ef480"
+  },
+  {
+   "id": "pearl-cew-pink",
+   "name": "cew pink",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-cew-pink.zip",
+   "hash": "c2979654184e7ce9"
+  },
+  {
+   "id": "sky-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-gw-purple-testmaster-anchor.zip",
+   "hash": "104bc48827655e91"
+  },
+  {
+   "id": "fire-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-gw-purple-testmaster-anchor.zip",
+   "hash": "72714ed4e7ebb339"
+  },
+  {
+   "id": "hud-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-gw-purple-testmaster-anchor.zip",
+   "hash": "9771313bee08d1e9"
+  },
+  {
+   "id": "axe-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-gw-purple-testmaster-anchor.zip",
+   "hash": "4739b8de15519bfc"
+  },
+  {
+   "id": "pickaxe-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-gw-purple-testmaster-anchor.zip",
+   "hash": "abc4eae37a8c132d"
+  },
+  {
+   "id": "armor-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-gw-purple-testmaster-anchor.zip",
+   "hash": "1a42fe031550a140"
+  },
+  {
+   "id": "netherite-sword-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-gw-purple-testmaster-anchor.zip",
+   "hash": "ba5de33de536e8c2"
+  },
+  {
+   "id": "netherite-armor-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-gw-purple-testmaster-anchor.zip",
+   "hash": "4dcba0e245526f3e"
+  },
+  {
+   "id": "totem-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-gw-purple-testmaster-anchor.zip",
+   "hash": "154ef589a3e544a2"
+  },
+  {
+   "id": "anchor-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-gw-purple-testmaster-anchor.zip",
+   "hash": "1d4c5fdb2c814581"
+  },
+  {
+   "id": "gap-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-gw-purple-testmaster-anchor.zip",
+   "hash": "553a2ebd98e7eada"
+  },
+  {
+   "id": "pearl-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-gw-purple-testmaster-anchor.zip",
+   "hash": "5c64fde731ad0074"
+  },
+  {
+   "id": "bow-gw-purple-testmaster-anchor",
+   "name": "gw purple testmaster anchor",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-gw-purple-testmaster-anchor.zip",
+   "hash": "9b95794423940372"
+  },
+  {
+   "id": "snow-k1rbe-and-kesu-pack",
+   "name": "k1rbe and kesu pack",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-k1rbe-and-kesu-pack.zip",
+   "hash": "c2e55a561ecf60c0"
+  },
+  {
+   "id": "grass-k1rbe-and-kesu-pack",
+   "name": "k1rbe and kesu pack",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-k1rbe-and-kesu-pack.zip",
+   "hash": "0d4d8a33b380e398"
+  },
+  {
+   "id": "totem-k1rbe-and-kesu-pack",
+   "name": "k1rbe and kesu pack",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-k1rbe-and-kesu-pack.zip",
+   "hash": "f6f4667e83b20b9e"
+  },
+  {
+   "id": "anchor-k1rbe-and-kesu-pack",
+   "name": "k1rbe and kesu pack",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-k1rbe-and-kesu-pack.zip",
+   "hash": "c2569ae35b3695b2"
+  },
+  {
+   "id": "glowstone-k1rbe-and-kesu-pack",
+   "name": "k1rbe and kesu pack",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-k1rbe-and-kesu-pack.zip",
+   "hash": "a4115748e5f52d20"
+  },
+  {
+   "id": "stone-kesu-private",
+   "name": "kesu private",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-kesu-private.zip",
+   "hash": "bf7caa054adef2e0"
+  },
+  {
+   "id": "deepslate-kesu-private",
+   "name": "kesu private",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-kesu-private.zip",
+   "hash": "d832a22d0b4f749b"
+  },
+  {
+   "id": "snow-kesu-private",
+   "name": "kesu private",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-kesu-private.zip",
+   "hash": "c2f77b905460e9fc"
+  },
+  {
+   "id": "grass-kesu-private",
+   "name": "kesu private",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-kesu-private.zip",
+   "hash": "39be9cc98297e533"
+  },
+  {
+   "id": "sky-kesu-private",
+   "name": "kesu private",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-kesu-private.zip",
+   "hash": "97da80fdeea7d37d"
+  },
+  {
+   "id": "fire-kesu-private",
+   "name": "kesu private",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-kesu-private.zip",
+   "hash": "a04fa254bf0c8b62"
+  },
+  {
+   "id": "hud-kesu-private",
+   "name": "kesu private",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-kesu-private.zip",
+   "hash": "96baf62f94fd91c2"
+  },
+  {
+   "id": "particles-kesu-private",
+   "name": "kesu private",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-kesu-private.zip",
+   "hash": "60d18755a6dcb766"
+  },
+  {
+   "id": "axe-kesu-private",
+   "name": "kesu private",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-kesu-private.zip",
+   "hash": "d338b140a04f3a4f"
+  },
+  {
+   "id": "pickaxe-kesu-private",
+   "name": "kesu private",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-kesu-private.zip",
+   "hash": "ca3998a258ef6ce8"
+  },
+  {
+   "id": "armor-kesu-private",
+   "name": "kesu private",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-kesu-private.zip",
+   "hash": "ea00a927e8c577bb"
+  },
+  {
+   "id": "diamond-sword-kesu-private",
+   "name": "kesu private",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-kesu-private.zip",
+   "hash": "8f96385a4c696137"
+  },
+  {
+   "id": "netherite-sword-kesu-private",
+   "name": "kesu private",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-kesu-private.zip",
+   "hash": "7265c1b4943d71fd"
+  },
+  {
+   "id": "diamond-armor-kesu-private",
+   "name": "kesu private",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-kesu-private.zip",
+   "hash": "24c04142128a33e2"
+  },
+  {
+   "id": "netherite-armor-kesu-private",
+   "name": "kesu private",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-kesu-private.zip",
+   "hash": "6ecd99442f54f6c9"
+  },
+  {
+   "id": "totem-kesu-private",
+   "name": "kesu private",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-kesu-private.zip",
+   "hash": "346becd8d4944632"
+  },
+  {
+   "id": "obsidian-kesu-private",
+   "name": "kesu private",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-kesu-private.zip",
+   "hash": "2a76e6b612e07ded"
+  },
+  {
+   "id": "glowstone-kesu-private",
+   "name": "kesu private",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-kesu-private.zip",
+   "hash": "b38fa47a729a7cd7"
+  },
+  {
+   "id": "gap-kesu-private",
+   "name": "kesu private",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-kesu-private.zip",
+   "hash": "006871500e9bcf0c"
+  },
+  {
+   "id": "pearl-kesu-private",
+   "name": "kesu private",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-kesu-private.zip",
+   "hash": "9b1063a7fea98341"
+  },
+  {
+   "id": "potion-kesu-private",
+   "name": "kesu private",
+   "category": "POTION",
+   "author": "tonqx",
+   "file": "styles/POTION/potion-kesu-private.zip",
+   "hash": "c46b0e6be9f1ac09"
+  },
+  {
+   "id": "bow-kesu-private",
+   "name": "kesu private",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-kesu-private.zip",
+   "hash": "e2385a1c5a653684"
+  },
+  {
+   "id": "stone-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-manos-purple-mashup.zip",
+   "hash": "cc4441e244c0209d"
+  },
+  {
+   "id": "deepslate-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-manos-purple-mashup.zip",
+   "hash": "a92be619b2fc64f4"
+  },
+  {
+   "id": "snow-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-manos-purple-mashup.zip",
+   "hash": "6f8087756e386223"
+  },
+  {
+   "id": "sky-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-manos-purple-mashup.zip",
+   "hash": "065c115093f4b73c"
+  },
+  {
+   "id": "fire-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-manos-purple-mashup.zip",
+   "hash": "a33c96ac760693ae"
+  },
+  {
+   "id": "hud-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-manos-purple-mashup.zip",
+   "hash": "91b47d397bc3ec5a"
+  },
+  {
+   "id": "sword-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-manos-purple-mashup.zip",
+   "hash": "c67ce98a4416c310"
+  },
+  {
+   "id": "axe-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-manos-purple-mashup.zip",
+   "hash": "38c069d6273561c5"
+  },
+  {
+   "id": "pickaxe-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-manos-purple-mashup.zip",
+   "hash": "cc81da52c9c7ec35"
+  },
+  {
+   "id": "armor-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-manos-purple-mashup.zip",
+   "hash": "7f0606c9822fd8cf"
+  },
+  {
+   "id": "diamond-sword-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-manos-purple-mashup.zip",
+   "hash": "d9d6863f9bd914f8"
+  },
+  {
+   "id": "netherite-sword-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-manos-purple-mashup.zip",
+   "hash": "2dddee474e8701c1"
+  },
+  {
+   "id": "diamond-armor-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-manos-purple-mashup.zip",
+   "hash": "79ef415abc2e5343"
+  },
+  {
+   "id": "netherite-armor-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-manos-purple-mashup.zip",
+   "hash": "0c85bfa76135c7ec"
+  },
+  {
+   "id": "shield-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-manos-purple-mashup.zip",
+   "hash": "42df038d5659d6b6"
+  },
+  {
+   "id": "totem-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-manos-purple-mashup.zip",
+   "hash": "3a3917103a6b7642"
+  },
+  {
+   "id": "crystal-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-manos-purple-mashup.zip",
+   "hash": "9d21eaeba4925e0e"
+  },
+  {
+   "id": "obsidian-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-manos-purple-mashup.zip",
+   "hash": "0bee139f69a8b5b7"
+  },
+  {
+   "id": "anchor-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-manos-purple-mashup.zip",
+   "hash": "da5aa142fdf6b7db"
+  },
+  {
+   "id": "glowstone-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-manos-purple-mashup.zip",
+   "hash": "5fb085035e88d1d4"
+  },
+  {
+   "id": "gap-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-manos-purple-mashup.zip",
+   "hash": "d2c4a7e66e7ebf65"
+  },
+  {
+   "id": "pearl-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-manos-purple-mashup.zip",
+   "hash": "5a660a61d5186b61"
+  },
+  {
+   "id": "bow-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-manos-purple-mashup.zip",
+   "hash": "157e2992359696b8"
+  },
+  {
+   "id": "xp-manos-purple-mashup",
+   "name": "manos_purple_mashup",
+   "category": "XP",
+   "author": "tonqx",
+   "file": "styles/XP/xp-manos-purple-mashup.zip",
+   "hash": "6fbf67e88536fe0a"
+  },
+  {
+   "id": "stone-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-tonqx-prvt-2.zip",
+   "hash": "4a9a0cb887b13a7c"
+  },
+  {
+   "id": "deepslate-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-tonqx-prvt-2.zip",
+   "hash": "5604f86f12f1f708"
+  },
+  {
+   "id": "snow-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-tonqx-prvt-2.zip",
+   "hash": "c90ad0b82260a361"
+  },
+  {
+   "id": "grass-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-tonqx-prvt-2.zip",
+   "hash": "2fc06084e5ada5f7"
+  },
+  {
+   "id": "fire-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-tonqx-prvt-2.zip",
+   "hash": "eec77a77dd22fbb5"
+  },
+  {
+   "id": "hud-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-tonqx-prvt-2.zip",
+   "hash": "797cb0d599e6769e"
+  },
+  {
+   "id": "inventory-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-tonqx-prvt-2.zip",
+   "hash": "9ef37f067e9f8392"
+  },
+  {
+   "id": "particles-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-tonqx-prvt-2.zip",
+   "hash": "3dc83db03d657b24"
+  },
+  {
+   "id": "sword-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-tonqx-prvt-2.zip",
+   "hash": "66351dde471b0307"
+  },
+  {
+   "id": "diamond-sword-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-tonqx-prvt-2.zip",
+   "hash": "d2af1d634c0f252b"
+  },
+  {
+   "id": "netherite-sword-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-tonqx-prvt-2.zip",
+   "hash": "1eda0e910d7b07de"
+  },
+  {
+   "id": "diamond-armor-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-tonqx-prvt-2.zip",
+   "hash": "cf9696577af209cf"
+  },
+  {
+   "id": "netherite-armor-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-tonqx-prvt-2.zip",
+   "hash": "ca017d09b3022a2c"
+  },
+  {
+   "id": "crystal-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-tonqx-prvt-2.zip",
+   "hash": "5f1922541914ddbb"
+  },
+  {
+   "id": "pearl-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-tonqx-prvt-2.zip",
+   "hash": "cbc42bcf96115dac"
+  },
+  {
+   "id": "bow-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-tonqx-prvt-2.zip",
+   "hash": "bd146d138ad9f10c"
+  },
+  {
+   "id": "xp-tonqx-prvt-2",
+   "name": "tonqx prvt 2",
+   "category": "XP",
+   "author": "tonqx",
+   "file": "styles/XP/xp-tonqx-prvt-2.zip",
+   "hash": "17731880ec176cd4"
+  },
+  {
+   "id": "deepslate-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-tonqx-star-v3-purple.zip",
+   "hash": "3b78cbb65a26098c"
+  },
+  {
+   "id": "sky-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-tonqx-star-v3-purple.zip",
+   "hash": "50a750ed59a9389e"
+  },
+  {
+   "id": "fire-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-tonqx-star-v3-purple.zip",
+   "hash": "338307e307d09f78"
+  },
+  {
+   "id": "hud-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-tonqx-star-v3-purple.zip",
+   "hash": "552f321d45917f6c"
+  },
+  {
+   "id": "inventory-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-tonqx-star-v3-purple.zip",
+   "hash": "7704aef02e574a63"
+  },
+  {
+   "id": "particles-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-tonqx-star-v3-purple.zip",
+   "hash": "eb199f335f292daa"
+  },
+  {
+   "id": "sword-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-tonqx-star-v3-purple.zip",
+   "hash": "b985947ed4d4e682"
+  },
+  {
+   "id": "armor-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-tonqx-star-v3-purple.zip",
+   "hash": "49adfc646bd28b98"
+  },
+  {
+   "id": "diamond-sword-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-tonqx-star-v3-purple.zip",
+   "hash": "18a3aca818822932"
+  },
+  {
+   "id": "netherite-sword-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-tonqx-star-v3-purple.zip",
+   "hash": "fa67b618d2ce8b60"
+  },
+  {
+   "id": "shield-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-tonqx-star-v3-purple.zip",
+   "hash": "2b0a61effbbc8d96"
+  },
+  {
+   "id": "totem-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-tonqx-star-v3-purple.zip",
+   "hash": "ae6196ab0b011641"
+  },
+  {
+   "id": "crystal-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-tonqx-star-v3-purple.zip",
+   "hash": "9531c0db1905eaed"
+  },
+  {
+   "id": "obsidian-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-tonqx-star-v3-purple.zip",
+   "hash": "2fb6a8bcd92acddf"
+  },
+  {
+   "id": "anchor-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-tonqx-star-v3-purple.zip",
+   "hash": "dcceade20fb32424"
+  },
+  {
+   "id": "glowstone-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-tonqx-star-v3-purple.zip",
+   "hash": "658a7a91b7b025fc"
+  },
+  {
+   "id": "gap-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-tonqx-star-v3-purple.zip",
+   "hash": "f2d0d5bc2f58df20"
+  },
+  {
+   "id": "pearl-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-tonqx-star-v3-purple.zip",
+   "hash": "8efeefe29dc7f401"
+  },
+  {
+   "id": "xp-tonqx-star-v3-purple",
+   "name": "tonqx star V3 Purple",
+   "category": "XP",
+   "author": "tonqx",
+   "file": "styles/XP/xp-tonqx-star-v3-purple.zip",
+   "hash": "c7b14b70c78b1132"
+  },
+  {
+   "id": "sky-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-tonqx-star-v3.zip",
+   "hash": "8dfc90a6b694a7e9"
+  },
+  {
+   "id": "hud-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-tonqx-star-v3.zip",
+   "hash": "e3951ea3bd56971d"
+  },
+  {
+   "id": "inventory-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-tonqx-star-v3.zip",
+   "hash": "6df50f56c59f7e23"
+  },
+  {
+   "id": "sword-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-tonqx-star-v3.zip",
+   "hash": "b19ddf8baf3f9997"
+  },
+  {
+   "id": "armor-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-tonqx-star-v3.zip",
+   "hash": "0c326cf47d74a7ef"
+  },
+  {
+   "id": "diamond-sword-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-tonqx-star-v3.zip",
+   "hash": "402cd7c51c33f4b3"
+  },
+  {
+   "id": "netherite-sword-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-tonqx-star-v3.zip",
+   "hash": "7dababa258cda7af"
+  },
+  {
+   "id": "shield-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-tonqx-star-v3.zip",
+   "hash": "3308c0416eccdd94"
+  },
+  {
+   "id": "totem-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-tonqx-star-v3.zip",
+   "hash": "2c08cd0a9b0b51f1"
+  },
+  {
+   "id": "crystal-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-tonqx-star-v3.zip",
+   "hash": "0e64ba28d89e7e74"
+  },
+  {
+   "id": "obsidian-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-tonqx-star-v3.zip",
+   "hash": "8cc0b1b5f86dd5b5"
+  },
+  {
+   "id": "anchor-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-tonqx-star-v3.zip",
+   "hash": "2d3bdc0b64eb6f43"
+  },
+  {
+   "id": "gap-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-tonqx-star-v3.zip",
+   "hash": "d7a0e01a8b80351b"
+  },
+  {
+   "id": "pearl-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-tonqx-star-v3.zip",
+   "hash": "1940fd903e97619a"
+  },
+  {
+   "id": "xp-tonqx-star-v3",
+   "name": "tonqx star V3",
+   "category": "XP",
+   "author": "tonqx",
+   "file": "styles/XP/xp-tonqx-star-v3.zip",
+   "hash": "969a9a5e19794b2b"
+  },
+  {
+   "id": "deepslate-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-vaunta-white-dropkey.zip",
+   "hash": "40a59af6b4fe2a4b"
+  },
+  {
+   "id": "snow-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-vaunta-white-dropkey.zip",
+   "hash": "61c06d707d2afc95"
+  },
+  {
+   "id": "grass-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-vaunta-white-dropkey.zip",
+   "hash": "58437ac05fa5703f"
+  },
+  {
+   "id": "fire-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-vaunta-white-dropkey.zip",
+   "hash": "a4dbdf46fd40532a"
+  },
+  {
+   "id": "hud-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-vaunta-white-dropkey.zip",
+   "hash": "4e46c6c19c6c767f"
+  },
+  {
+   "id": "inventory-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-vaunta-white-dropkey.zip",
+   "hash": "319f8c85b4436489"
+  },
+  {
+   "id": "particles-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-vaunta-white-dropkey.zip",
+   "hash": "729ddd8f8ea50cdc"
+  },
+  {
+   "id": "sword-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-vaunta-white-dropkey.zip",
+   "hash": "4e247bf68e8a6654"
+  },
+  {
+   "id": "axe-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-vaunta-white-dropkey.zip",
+   "hash": "63c3817ff579f990"
+  },
+  {
+   "id": "pickaxe-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-vaunta-white-dropkey.zip",
+   "hash": "3e84dcf5426e38b4"
+  },
+  {
+   "id": "mace-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "MACE",
+   "author": "tonqx",
+   "file": "styles/MACE/mace-vaunta-white-dropkey.zip",
+   "hash": "83ddb73950f79865"
+  },
+  {
+   "id": "armor-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-vaunta-white-dropkey.zip",
+   "hash": "a1677c783ca38914"
+  },
+  {
+   "id": "diamond-sword-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "DIAMOND_SWORD",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_SWORD/diamond-sword-vaunta-white-dropkey.zip",
+   "hash": "c596885904322c1e"
+  },
+  {
+   "id": "netherite-sword-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "NETHERITE_SWORD",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_SWORD/netherite-sword-vaunta-white-dropkey.zip",
+   "hash": "f2bf57299b3de791"
+  },
+  {
+   "id": "diamond-armor-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-vaunta-white-dropkey.zip",
+   "hash": "ab977938404dbd20"
+  },
+  {
+   "id": "netherite-armor-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-vaunta-white-dropkey.zip",
+   "hash": "355c4f41b84156d8"
+  },
+  {
+   "id": "shield-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-vaunta-white-dropkey.zip",
+   "hash": "cc541f25a3b53aa1"
+  },
+  {
+   "id": "totem-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-vaunta-white-dropkey.zip",
+   "hash": "f37144cfed228c5e"
+  },
+  {
+   "id": "obsidian-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-vaunta-white-dropkey.zip",
+   "hash": "c02a19ef4774904f"
+  },
+  {
+   "id": "anchor-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-vaunta-white-dropkey.zip",
+   "hash": "04736bbe35336db5"
+  },
+  {
+   "id": "glowstone-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-vaunta-white-dropkey.zip",
+   "hash": "45962162131345a4"
+  },
+  {
+   "id": "gap-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-vaunta-white-dropkey.zip",
+   "hash": "2228bfb6c4ca6b87"
+  },
+  {
+   "id": "pearl-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-vaunta-white-dropkey.zip",
+   "hash": "da006ab2ff98d2e0"
+  },
+  {
+   "id": "bow-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-vaunta-white-dropkey.zip",
+   "hash": "b48594cbec7c0a98"
+  },
+  {
+   "id": "xp-vaunta-white-dropkey",
+   "name": "vaunta white dropkey",
+   "category": "XP",
+   "author": "tonqx",
+   "file": "styles/XP/xp-vaunta-white-dropkey.zip",
+   "hash": "a64130b82fe7a9e5"
+  },
+  {
+   "id": "snow-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-xgomme-private-mashup.zip",
+   "hash": "67c94f6044332eef"
+  },
+  {
+   "id": "grass-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-xgomme-private-mashup.zip",
+   "hash": "e4522dbc799a1070"
+  },
+  {
+   "id": "fire-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-xgomme-private-mashup.zip",
+   "hash": "dadb730718b13474"
+  },
+  {
+   "id": "hud-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-xgomme-private-mashup.zip",
+   "hash": "8eb1a2eb96e36a31"
+  },
+  {
+   "id": "inventory-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-xgomme-private-mashup.zip",
+   "hash": "3af700fbbba91043"
+  },
+  {
+   "id": "particles-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-xgomme-private-mashup.zip",
+   "hash": "c7a653a06e7bb10b"
+  },
+  {
+   "id": "sword-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "SWORD",
+   "author": "tonqx",
+   "file": "styles/SWORD/sword-xgomme-private-mashup.zip",
+   "hash": "f7bafe353f307713"
+  },
+  {
+   "id": "axe-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-xgomme-private-mashup.zip",
+   "hash": "f3b0cda8552bf472"
+  },
+  {
+   "id": "pickaxe-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "PICKAXE",
+   "author": "tonqx",
+   "file": "styles/PICKAXE/pickaxe-xgomme-private-mashup.zip",
+   "hash": "7879c853f9c7e04b"
+  },
+  {
+   "id": "mace-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "MACE",
+   "author": "tonqx",
+   "file": "styles/MACE/mace-xgomme-private-mashup.zip",
+   "hash": "e5e18a7c1a874f18"
+  },
+  {
+   "id": "armor-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "ARMOR",
+   "author": "tonqx",
+   "file": "styles/ARMOR/armor-xgomme-private-mashup.zip",
+   "hash": "89a54b8a2306d5f7"
+  },
+  {
+   "id": "diamond-armor-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "DIAMOND_ARMOR",
+   "author": "tonqx",
+   "file": "styles/DIAMOND_ARMOR/diamond-armor-xgomme-private-mashup.zip",
+   "hash": "98811b7692e39b74"
+  },
+  {
+   "id": "netherite-armor-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "NETHERITE_ARMOR",
+   "author": "tonqx",
+   "file": "styles/NETHERITE_ARMOR/netherite-armor-xgomme-private-mashup.zip",
+   "hash": "a6fdc6392f85e4f5"
+  },
+  {
+   "id": "shield-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-xgomme-private-mashup.zip",
+   "hash": "bef879fcedaa5207"
+  },
+  {
+   "id": "totem-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-xgomme-private-mashup.zip",
+   "hash": "543fdb53b2765004"
+  },
+  {
+   "id": "crystal-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-xgomme-private-mashup.zip",
+   "hash": "585a6bf64e3493e9"
+  },
+  {
+   "id": "obsidian-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-xgomme-private-mashup.zip",
+   "hash": "7c40c93935f78202"
+  },
+  {
+   "id": "anchor-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-xgomme-private-mashup.zip",
+   "hash": "cdcf9cc3a4e2aac3"
+  },
+  {
+   "id": "glowstone-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-xgomme-private-mashup.zip",
+   "hash": "b4296bf9f214f815"
+  },
+  {
+   "id": "gap-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "GAP",
+   "author": "tonqx",
+   "file": "styles/GAP/gap-xgomme-private-mashup.zip",
+   "hash": "3a3fabfe218f55c8"
+  },
+  {
+   "id": "pearl-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-xgomme-private-mashup.zip",
+   "hash": "6004ef06edd30a71"
+  },
+  {
+   "id": "potion-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "POTION",
+   "author": "tonqx",
+   "file": "styles/POTION/potion-xgomme-private-mashup.zip",
+   "hash": "81e034575651ae44"
+  },
+  {
+   "id": "bow-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-xgomme-private-mashup.zip",
+   "hash": "4e490092e24c40e0"
+  },
+  {
+   "id": "xp-xgomme-private-mashup",
+   "name": "xGomme private mashup",
+   "category": "XP",
+   "author": "tonqx",
+   "file": "styles/XP/xp-xgomme-private-mashup.zip",
+   "hash": "c8ad389f87defff2"
+  },
+  {
+   "id": "stone-need-me",
+   "name": "need me",
+   "category": "STONE",
+   "author": "tonqx",
+   "file": "styles/STONE/stone-need-me.zip",
+   "hash": "df370648709b1a6c"
+  },
+  {
+   "id": "deepslate-need-me",
+   "name": "need me",
+   "category": "DEEPSLATE",
+   "author": "tonqx",
+   "file": "styles/DEEPSLATE/deepslate-need-me.zip",
+   "hash": "8541d976aebd119e"
+  },
+  {
+   "id": "snow-need-me",
+   "name": "need me",
+   "category": "SNOW",
+   "author": "tonqx",
+   "file": "styles/SNOW/snow-need-me.zip",
+   "hash": "c0c798316bd51da3"
+  },
+  {
+   "id": "grass-need-me",
+   "name": "need me",
+   "category": "GRASS",
+   "author": "tonqx",
+   "file": "styles/GRASS/grass-need-me.zip",
+   "hash": "58e92bb7377f259f"
+  },
+  {
+   "id": "sky-need-me",
+   "name": "need me",
+   "category": "SKY",
+   "author": "tonqx",
+   "file": "styles/SKY/sky-need-me.zip",
+   "hash": "298ec8e3f6822fc1"
+  },
+  {
+   "id": "fire-need-me",
+   "name": "need me",
+   "category": "FIRE",
+   "author": "tonqx",
+   "file": "styles/FIRE/fire-need-me.zip",
+   "hash": "4057ad0a9df84b90"
+  },
+  {
+   "id": "hud-need-me",
+   "name": "need me",
+   "category": "HUD",
+   "author": "tonqx",
+   "file": "styles/HUD/hud-need-me.zip",
+   "hash": "35b90f43bee1c1f9"
+  },
+  {
+   "id": "inventory-need-me",
+   "name": "need me",
+   "category": "INVENTORY",
+   "author": "tonqx",
+   "file": "styles/INVENTORY/inventory-need-me.zip",
+   "hash": "31621b1e5331ca67"
+  },
+  {
+   "id": "particles-need-me",
+   "name": "need me",
+   "category": "PARTICLES",
+   "author": "tonqx",
+   "file": "styles/PARTICLES/particles-need-me.zip",
+   "hash": "e70a708b86fb3474"
+  },
+  {
+   "id": "axe-need-me",
+   "name": "need me",
+   "category": "AXE",
+   "author": "tonqx",
+   "file": "styles/AXE/axe-need-me.zip",
+   "hash": "3f23be82ffc02d20"
+  },
+  {
+   "id": "mace-need-me",
+   "name": "need me",
+   "category": "MACE",
+   "author": "tonqx",
+   "file": "styles/MACE/mace-need-me.zip",
+   "hash": "1e62236bafa6fa8a"
+  },
+  {
+   "id": "shield-need-me",
+   "name": "need me",
+   "category": "SHIELD",
+   "author": "tonqx",
+   "file": "styles/SHIELD/shield-need-me.zip",
+   "hash": "274155b59262c3a8"
+  },
+  {
+   "id": "totem-need-me",
+   "name": "need me",
+   "category": "TOTEM",
+   "author": "tonqx",
+   "file": "styles/TOTEM/totem-need-me.zip",
+   "hash": "fb5786d326570ac5"
+  },
+  {
+   "id": "crystal-need-me",
+   "name": "need me",
+   "category": "CRYSTAL",
+   "author": "tonqx",
+   "file": "styles/CRYSTAL/crystal-need-me.zip",
+   "hash": "a6dffba415d2e888"
+  },
+  {
+   "id": "obsidian-need-me",
+   "name": "need me",
+   "category": "OBSIDIAN",
+   "author": "tonqx",
+   "file": "styles/OBSIDIAN/obsidian-need-me.zip",
+   "hash": "c87d871e4bcdd084"
+  },
+  {
+   "id": "anchor-need-me",
+   "name": "need me",
+   "category": "ANCHOR",
+   "author": "tonqx",
+   "file": "styles/ANCHOR/anchor-need-me.zip",
+   "hash": "460ce08659e30946"
+  },
+  {
+   "id": "glowstone-need-me",
+   "name": "need me",
+   "category": "GLOWSTONE",
+   "author": "tonqx",
+   "file": "styles/GLOWSTONE/glowstone-need-me.zip",
+   "hash": "5b784113dfaa3a1a"
+  },
+  {
+   "id": "pearl-need-me",
+   "name": "need me",
+   "category": "PEARL",
+   "author": "tonqx",
+   "file": "styles/PEARL/pearl-need-me.zip",
+   "hash": "76246f421f2c290e"
+  },
+  {
+   "id": "bow-need-me",
+   "name": "need me",
+   "category": "BOW",
+   "author": "tonqx",
+   "file": "styles/BOW/bow-need-me.zip",
+   "hash": "672a9797a658131e"
+  }
+ ]
 }
